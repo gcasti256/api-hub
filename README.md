@@ -1,11 +1,18 @@
 # API Hub
 
-A unified API aggregator with built-in interactive playground, rate limiting, caching, and auto-generated OpenAPI documentation.
-
-![Node.js](https://img.shields.io/badge/Node.js-20+-green?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue?style=flat-square)
-![Express](https://img.shields.io/badge/Express-5-black?style=flat-square)
+![Build](https://github.com/gcasti256/api-hub/actions/workflows/ci.yml/badge.svg)
+![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=flat-square&logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue?style=flat-square&logo=typescript&logoColor=white)
+![Express](https://img.shields.io/badge/Express-5-black?style=flat-square&logo=express&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+A unified API aggregator that proxies weather, crypto, news, and GitHub data through a single REST gateway. Includes an interactive browser playground for testing endpoints, in-memory response caching with configurable TTL, per-IP rate limiting, auto-generated OpenAPI 3.0 docs, and Helmet.js security headers out of the box.
+
+## Demo
+
+<!-- Add screenshot here -->
+<!-- ![API Hub Playground](docs/screenshot.png) -->
+_Screenshot: capture the `/playground` UI into `docs/screenshot.png` and uncomment the line above._
 
 ## Features
 
@@ -43,14 +50,33 @@ A unified API aggregator with built-in interactive playground, rate limiting, ca
 
 ## Getting Started
 
+### Prerequisites
+
+- Node.js 20+
+- npm
+
+### Installation
+
 ```bash
-git clone https://github.com/georgecastillo/api-hub.git
+git clone https://github.com/gcasti256/api-hub.git
 cd api-hub
 npm install
+```
+
+### Development
+
+```bash
 npm run dev
 ```
 
 Open [http://localhost:4000/playground](http://localhost:4000/playground) to explore the API.
+
+### Production Build
+
+```bash
+npm run build
+npm start
+```
 
 ## Architecture
 
@@ -67,4 +93,4 @@ src/
 
 ## License
 
-MIT
+MIT -- George Castillo
